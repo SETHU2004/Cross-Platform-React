@@ -1,0 +1,114 @@
+/* App.css */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8fff8;
+  color: #1a3d1a;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4 {
+  color: #1a3d1a;
+}
+
+button {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #c6e6c6;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+}
+
+.navbar {
+  background-color: #1a3d1a;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 20px;
+  align-items: center;
+}
+
+.navbar a {
+  color: white;
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #a0d6a0;
+}
+
+.footer {
+  background-color: #1a3d1a;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 20px;
+}
+
+.input {
+  border: 1px solid #c6e6c6;
+  padding: 8px;
+  border-radius: 5px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.button-primary {
+  background-color: #1a3d1a;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+
+.button-primary:hover {
+  background-color: #145214;
+}
+
+.button-danger {
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+
+.button-danger:hover {
+  background-color: #b02a25;
+}
+/* Full height and flex layout */
+html, body, #root, .app-container {
+  height: 100%;
+  margin: 0;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-content {
+  flex: 1;
+  padding: 20px;
+  background-color: #f7fff7; /* light green background */
+}
+
+/* Footer */
+footer {
+  background-color: #2f855a; /* dark green */
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: auto;
+}

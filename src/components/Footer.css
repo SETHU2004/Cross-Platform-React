@@ -1,0 +1,13 @@
+html, body, #root, .app-container {
+  height: 100%;
+  margin: 0;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  flex: 1; /* take remaining space so footer stays at bottom */
+}

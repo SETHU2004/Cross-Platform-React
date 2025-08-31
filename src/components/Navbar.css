@@ -1,0 +1,60 @@
+/* Navbar.css */
+
+.navbar {
+  background-color: #28a745; /* green */
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.menu a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: white;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    background-color: #28a745;
+    position: absolute;
+    top: 60px;
+    right: 0;
+    padding: 10px;
+  }
+  .menu.open {
+    display: flex;
+  }
+  .menu-toggle {
+    display: block;
+  }
+}
